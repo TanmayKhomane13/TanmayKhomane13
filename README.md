@@ -32,10 +32,10 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 - Building RAG pipelines, fine-tuned models and AI-powered applications.
 - Unity Game Developer and Founder of **ArcadeFox Studio**.
 - Passionate about practical engineering, problem-solving and continuous learning.
+
 ---
 
 ## Tech Stack
-
 
 ### AI Engineering & Machine Learning
 
@@ -47,7 +47,7 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" title="Pandas"/>
 </p>
 
-`LLMs` · `RAG` · `NLP` · `PEFT / LoRA` · `FAISS` · `Machine Learning`
+`LLMs` · `RAG` · `NLP` · `PEFT / LoRA` · `FAISS` · `ChromaDB` · `Machine Learning`
 
 ### Game Development
 
@@ -77,14 +77,15 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 
 ---
 
-## Recent Project
-
-### Staxio — AI-Powered Subscription Management System
-
-Developed during an 8-hour virtual hackathon, Staxio combines subscription management with an AI assistant for internal business operations.
+## GitHub Stats & Activity
 
 <div align="center">
-  <img src="assets/Staxio-demo.gif" width="640" alt="Staxio Demo"/>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=TanmayKhomane13&show_icons=true&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9" height="175" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak"/>
+</p>
+
 </div>
 
 ---
