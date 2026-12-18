@@ -1,21 +1,21 @@
 <div align="center">
 
 <div align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Tanmay Khomane - AI/ML Engineer and Unity Game Developer"/>
+  <img src="assets/banner.jpg" width="100%" alt="Tanmay Khomane - AI/ML Engineer"/>
 </div>
 
 <br/>
 
 # Tanmay Khomane
 
-### AI/ML Engineer | Unity Game Developer
+### AI/ML Engineer
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=TanmayKhomane13&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile views"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=40&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=1000&height=55&lines=Building+Intelligent+AI+Systems;Exploring+GenAI%2C+LLMs+%26+Machine+Learning;Developing+Interactive+Worlds+with+Unity" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Tenor+Sans&weight=400&size=34&duration=2600&pause=1600&color=ff6300&center=true&vCenter=true&width=1000&height=55&lines=AI%2FML+Engineer+building+intelligent+agents;Designing+RAG+pipelines+%26+fine-tuning+LLMs;Shipping+production-ready+local+AI+apps" alt="Typing animation"/>
 </div>
 
 <br/>
@@ -30,7 +30,6 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 
 - Interested in Machine Learning, Generative AI, NLP and LLMs.
 - Building RAG pipelines, fine-tuned models and AI-powered applications.
-- Unity Game Developer and Founder of **ArcadeFox Studio**.
 - Passionate about practical engineering, problem-solving and continuous learning.
 
 ---
@@ -39,41 +38,148 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 
 ### AI Engineering & Machine Learning
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="42" height="42" title="PyTorch"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" title="Scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" title="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" title="Pandas"/>
-</p>
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center" width="105">
+      <a href="https://www.python.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python" />
+      </a>
+      <br /><sub>Python</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://pytorch.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" />
+      </a>
+      <br /><sub>PyTorch</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://scikit-learn.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="Scikit-learn" />
+      </a>
+      <br /><sub>Scikit-learn</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://numpy.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" />
+      </a>
+      <br /><sub>NumPy</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://pandas.pydata.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="38" height="38" alt="Pandas" />
+      </a>
+      <br /><sub>Pandas</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://huggingface.co/">
+        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="38" height="38" alt="Hugging Face" />
+      </a>
+      <br /><sub>Hugging Face</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://www.langchain.com/">
+        <img src="https://cdn.simpleicons.org/langchain/2FA48A" width="38" height="38" alt="LangChain" />
+      </a>
+      <br /><sub>LangChain</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="105">
+      <a href="https://www.trychroma.com/">
+        <img src="https://avatars.githubusercontent.com/u/105881770?s=200&v=4" width="38" height="38" alt="ChromaDB" />
+      </a>
+      <br /><sub>ChromaDB</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://www.gradio.app/">
+        <img src="https://cdn.simpleicons.org/gradio/F97316" width="38" height="38" alt="Gradio" />
+      </a>
+      <br /><sub>Gradio</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://www.sqlite.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="SQLite" />
+      </a>
+      <br /><sub>SQLite</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 `LLMs` · `RAG` · `NLP` · `PEFT / LoRA` · `FAISS` · `ChromaDB` · `Machine Learning`
 
-### Game Development
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="42" height="42" title="Unity"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="42" height="42" title="C#"/>
-</p>
-
-`Unity 2D / 3D` · `Gameplay Programming` · `Game Physics` · `Animation` · `Level Design` · `UI Implementation`
-
 ### Programming Languages
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="42" height="42" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="42" height="42" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="42" height="42" title="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" title="Python"/>
-</p>
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center" width="105">
+      <a href="https://en.cppreference.com/w/c">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="38" height="38" alt="C" />
+      </a>
+      <br /><sub>C</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://isocpp.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" />
+      </a>
+      <br /><sub>C++</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://www.python.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python" />
+      </a>
+      <br /><sub>Python</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ### Tools & Workflow
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" title="Git"/>
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" title="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="42" height="42" title="Jupyter"/>
-</p>
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center" width="105">
+      <a href="https://git-scm.com/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="Git" />
+      </a>
+      <br /><sub>Git</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://github.com/">
+        <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+      </a>
+      <br /><sub>GitHub</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://code.visualstudio.com/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" />
+      </a>
+      <br /><sub>VS Code</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://jupyter.org/">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="38" height="38" alt="Jupyter" />
+      </a>
+      <br /><sub>Jupyter</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://colab.research.google.com/">
+        <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="38" height="38" alt="Google Colab" />
+      </a>
+      <br /><sub>Google Colab</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
@@ -92,9 +198,8 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 
 ## Certifications
 
-- Generative AI Engineering with LLMs Specialization - IBM, Coursera
+- Generative AI Engineering with LLMs Specialization — IBM, Coursera
 - Machine Learning Specialization — Stanford University, Coursera
-- Game Design and Development using Unity Specialization — Michigan State University, Coursera
 - Learn Python Programming Masterclass — Udemy
 - Beginning C++ Programming — Udemy
 
@@ -104,17 +209,27 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 
 <div align="center">
 
-<a href="https://github.com/TanmayKhomane13">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/tanmay-khomane-01ba60315">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://arcadefox-studio.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://tanmay-khomane13.itch.io/">
-  <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/>
-</a>
+<table align="center">
+  <tr>
+    <td align="center" width="105">
+      <a href="https://github.com/TanmayKhomane13">
+        <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+      </a>
+      <br /><sub>GitHub</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://www.linkedin.com/in/tanmay-khomane-01ba60315">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn" />
+      </a>
+      <br /><sub>LinkedIn</sub>
+    </td>
+    <td align="center" width="105">
+      <a href="https://huggingface.co/TanmayKhomane13">
+        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="38" height="38" alt="Hugging Face" />
+      </a>
+      <br /><sub>Hugging Face</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
