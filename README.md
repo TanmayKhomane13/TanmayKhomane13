@@ -1,18 +1,10 @@
 <div align="center">
 
-<div align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Tanmay Khomane - AI/ML Engineer"/>
-</div>
-
 <br/>
 
 # Tanmay Khomane
 
 ### AI/ML Engineer
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=TanmayKhomane13&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile views"/>
-</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Tenor+Sans&weight=400&size=34&duration=2600&pause=1600&color=ff6300&center=true&vCenter=true&width=1000&height=55&lines=AI%2FML+Engineer+building+intelligent+agents;Designing+RAG+pipelines+%26+fine-tuning+LLMs;Shipping+production-ready+local+AI+apps" alt="Typing animation"/>
