@@ -16,11 +16,12 @@
 
 ## About Me
 
-Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune** | CGPA: **8.64**
-
-- Interested in Machine Learning, Generative AI, NLP and LLMs.
-- Building RAG pipelines, fine-tuned models and AI-powered applications.
-- Passionate about practical engineering, problem-solving and continuous learning.
+- Third-year Computer Engineering student focused on AI Engineering, Generative AI, and Supervised Machine Learning,
+with hands-on experience building LLM-powered applications and ML models.
+- Developed ORLENA, an AI-powered hotel discovery and booking assistant featuring a custom ReAct agent, human-in-the-loop booking confirmation,
+Retrieval-Augmented Generation (RAG) with query decomposition and fine-tuned language models.
+- Interested in building
+practical AI systems and seeking AI/ML Engineering internship opportunities.
 
 ---
 
@@ -178,7 +179,6 @@ Computer Engineering student at **Pimpri Chinchwad College of Engineering, Pune*
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=TanmayKhomane13&show_icons=true&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9" height="175" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak"/>
 </p>
 
