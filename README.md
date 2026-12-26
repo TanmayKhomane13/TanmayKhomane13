@@ -1,48 +1,40 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=dark&v=2026-11-11" width="100%" alt="Tanmay Khomane's repositories as a metro map, one line per language" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=light&v=2026-12-27" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="About Tanmay Khomane: AI/ML Engineer with experience in building ReAct Agents that don't take sensitive actions without your permission" />
 </picture>
-
-<br /><br />
+<br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=dark&v=2026-11-11" width="100%" alt="About Tanmay Khomane: AI/ML Engineer with experience in building ReAct Agents that don't take sensitive actions without your permission" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=light&v=2026-12-27" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="Tanmay Khomane's repositories as a metro map, one line per language" />
 </picture>
-
 <br />
 
 <p align="center">
   <a href="https://github.com/TanmayKhomane13/Orlena---AI-Hotel-Booking-Agent">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=light&v=2026-11-11" />
-      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=dark&v=2026-11-11" width="49%" alt="Orlena---AI-Hotel-Booking-Agent: Orlena is an AI Agent that assists with hotel discovery and booking featuring intent classification, RAG-based hotel information retrieval, and SQLite-backed reservation management and data-driven insights." />
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=light&v=2026-12-27" />
+      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=dark&v=2026-12-27" width="49%" alt="Orlena---AI-Hotel-Booking-Agent: Orlena is an AI Agent that assists with hotel discovery and booking featuring intent classification, RAG-based hotel information retrieval, and SQLite-backed reservation management and data-driven insights." />
     </picture>
   </a>
   <a href="https://github.com/TanmayKhomane13/Agent-247">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=light&v=2026-11-11" />
-      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=dark&v=2026-11-11" width="49%" alt="Agent-247: An AI agent that helps users find, compare and choose better quick-service food options based on their preferences, budget, nutritional needs and customer feedback." />
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=light&v=2026-12-27" />
+      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=dark&v=2026-12-27" width="49%" alt="Agent-247: An AI agent that helps users find, compare and choose better quick-service food options based on their preferences, budget, nutritional needs and customer feedback." />
     </picture>
   </a>
 </p>
 
 <br />
 
-<br />
-
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=light&v=2026-12-27" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<br />
-
 </div>
-
-<div align="center">
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Tenor+Sans&weight=400&size=34&duration=2600&pause=1600&color=ff6300&center=true&vCenter=true&width=1000&height=55&lines=AI%2FML+Engineer+building+intelligent+agents;Designing+RAG+pipelines+%26+fine-tuning+LLMs;Shipping+production-ready+local+AI+apps" alt="Typing animation"/>
