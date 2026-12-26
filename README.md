@@ -179,7 +179,16 @@ practical AI systems and seeking AI/ML Engineering internship opportunities.
 <div align="center">
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanmayKhomane13&theme=monokai" width="100%" alt="Profile Details" />
+</p>
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanmayKhomane13&theme=monokai" height="175" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanmayKhomane13&theme=monokai&utcOffset=5.5" height="175" alt="Productive Time" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak" />
 </p>
 
 </div>
