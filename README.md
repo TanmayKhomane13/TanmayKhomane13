@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=light&v=2026-12-27" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="About Tanmay Khomane: AI/ML Engineer with experience in building ReAct Agents that don't take sensitive actions without your permission" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=light&v=2026-12-27-2" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=tanmaykhomane13&mode=dark&v=2026-12-27-2" width="100%" alt="About Tanmay Khomane: AI/ML Engineer with experience in building ReAct Agents that don't take sensitive actions without your permission" />
 </picture>
 <br />
 
@@ -15,14 +15,14 @@
 <p align="center">
   <a href="https://github.com/TanmayKhomane13/Orlena---AI-Hotel-Booking-Agent">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=light&v=2026-12-27" />
-      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=dark&v=2026-12-27" width="49%" alt="Orlena---AI-Hotel-Booking-Agent: Orlena is an AI Agent that assists with hotel discovery and booking featuring intent classification, RAG-based hotel information retrieval, and SQLite-backed reservation management and data-driven insights." />
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=light&v=2026-12-27-2" />
+      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=0&r=Orlena---AI-Hotel-Booking-Agent&mode=dark&v=2026-12-27-2" width="49%" alt="Orlena---AI-Hotel-Booking-Agent: Orlena is an AI Agent that assists with hotel discovery and booking featuring intent classification, RAG-based hotel information retrieval, and SQLite-backed reservation management and data-driven insights." />
     </picture>
   </a>
   <a href="https://github.com/TanmayKhomane13/Agent-247">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=light&v=2026-12-27" />
-      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=dark&v=2026-12-27" width="49%" alt="Agent-247: An AI agent that helps users find, compare and choose better quick-service food options based on their preferences, budget, nutritional needs and customer feedback." />
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=light&v=2026-12-27-2" />
+      <img src="https://www.gitskins.com/api/section/metro-card?username=tanmaykhomane13&i=1&r=Agent-247&mode=dark&v=2026-12-27-2" width="49%" alt="Agent-247: An AI agent that helps users find, compare and choose better quick-service food options based on their preferences, budget, nutritional needs and customer feedback." />
     </picture>
   </a>
 </p>
@@ -30,8 +30,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=light&v=2026-12-27" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=light&v=2026-12-27-2" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=tanmaykhomane13&mode=dark&v=2026-12-27-2" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 </div>
@@ -41,8 +41,6 @@
 </div>
 
 <br/>
-
-</div>
 
 ---
 
@@ -177,7 +175,10 @@ practical AI systems and seeking AI/ML Engineering internship opportunities.
     </td>
     <td align="center" width="105">
       <a href="https://github.com/">
-        <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+          <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+        </picture>
       </a>
       <br /><sub>GitHub</sub>
     </td>
@@ -211,16 +212,28 @@ practical AI systems and seeking AI/ML Engineering internship opportunities.
 <div align="center">
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanmayKhomane13&theme=monokai" width="100%" alt="Profile Details" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanmayKhomane13&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanmayKhomane13&theme=monokai" width="100%" alt="Profile Details" />
+  </picture>
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanmayKhomane13&theme=monokai" height="175" alt="Top Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanmayKhomane13&theme=monokai&utcOffset=5.5" height="175" alt="Productive Time" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanmayKhomane13&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanmayKhomane13&theme=monokai" height="175" alt="Top Languages" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanmayKhomane13&theme=default&utcOffset=5.5" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanmayKhomane13&theme=monokai&utcOffset=5.5" height="175" alt="Productive Time" />
+  </picture>
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=FFFFFF&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" />
+    <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak" />
+  </picture>
 </p>
 
 </div>
@@ -244,7 +257,10 @@ practical AI systems and seeking AI/ML Engineering internship opportunities.
   <tr>
     <td align="center" width="105">
       <a href="https://github.com/TanmayKhomane13">
-        <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+          <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" />
+        </picture>
       </a>
       <br /><sub>GitHub</sub>
     </td>
