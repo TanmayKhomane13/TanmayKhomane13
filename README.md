@@ -7,8 +7,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=light&v=2026-12-27" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=dark&v=2026-12-27" width="100%" alt="Tanmay Khomane's repositories as a metro map, one line per language" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=light&v=2026-12-27-2" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=tanmaykhomane13&mode=dark&v=2026-12-27-2" width="100%" alt="Tanmay Khomane's repositories as a metro map, one line per language" />
 </picture>
 <br />
 
