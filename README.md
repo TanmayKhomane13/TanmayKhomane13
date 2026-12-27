@@ -231,8 +231,8 @@ practical AI systems and seeking AI/ML Engineering internship opportunities.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=FFFFFF&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" />
-    <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" height="175" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=FFFFFF&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&v=2026-12-27-2" />
+    <img src="https://streak-stats.demolab.com?user=TanmayKhomane13&hide_border=true&background=0D1117&ring=ff6300&fire=ff6300&currStreakLabel=ff6300&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&v=2026-12-27-2" height="175" alt="GitHub Streak" />
   </picture>
 </p>
 
